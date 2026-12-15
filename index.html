@@ -1,109 +1,751 @@
-<!doctype html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML &amp; UI Projects | Lalit Bisht</title>
   <meta name="description" content="Selected HTML and responsive UI projects by Lalit Bisht, Senior Frontend and UI Developer.">
-  <title>HTML & UI Projects | Lalit Bisht</title>
+  <meta name="keywords" content="Lalit Bisht, HTML5, CSS3, SCSS, BEM, Flexbox, CSS Grid, Responsive UI Projects, PSD to HTML, Frontend Portfolio">
+  <meta name="author" content="Lalit Bisht">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bishtdbest.github.io/html-projects/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lalit Bisht — bishtdbest">
+  <meta property="og:title" content="HTML &amp; UI Projects | Lalit Bisht">
+  <meta property="og:description" content="A focused collection of responsive interfaces built with semantic HTML, modern CSS and mobile-first frontend techniques.">
+  <meta property="og:url" content="https://bishtdbest.github.io/html-projects/">
+  <meta property="og:image" content="../../images/portfolio_wp_corp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTML &amp; UI Projects | Lalit Bisht">
+  <meta name="twitter:description" content="Selected HTML and responsive UI projects by Lalit Bisht, Senior Frontend and UI Developer.">
+  <meta name="twitter:image" content="../../images/portfolio_wp_corp.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "HTML & UI Projects | Lalit Bisht",
+    "description": "Selected HTML and responsive UI projects by Lalit Bisht, Senior Frontend and UI Developer.",
+    "url": "https://bishtdbest.github.io/html-projects/",
+    "author": {
+      "@type": "Person",
+      "name": "Lalit Bisht",
+      "jobTitle": "Senior Frontend / UI Developer",
+      "url": "https://bishtdbest.github.io/"
+    }
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#123B35',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CFF9F0',
+        'on-primary-container': '#00201C',
+        'secondary': '#2F795F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#BCFFE1',
+        'on-secondary-container': '#002116',
+        'accent': '#E9A23B',
+        'on-accent': '#2A1800',
+        'accent-container': '#FFEEDD',
+        'on-accent-container': '#462A00',
+        'background': '#F8FAF7',
+        'on-background': '#252D2B',
+        'surface': '#FFFFFF',
+        'on-surface': '#252D2B',
+        'surface-variant': '#EAF3EF',
+        'on-surface-variant': '#404846',
+        'surface-container-low': '#F6FEFB',
+        'surface-container': '#F8FAF7',
+        'surface-container-high': '#DCE4E1',
+        'outline': '#707976',
+        'outline-variant': '#DCE4E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#1D6A51',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-xl': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-xl-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'carousel-slide': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'carousel-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'carousel-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    :root{--bg:#07111f;--panel:#0e1b2d;--panel2:#12243a;--text:#eef5ff;--muted:#a9bbd0;--line:#29415e;--accent:#61dafb;--accent2:#8b7cff;--max:1180px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(135deg,#07111f,#0b1728 55%,#11152b);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 36px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid rgba(41,65,94,.55)}.brand{font-weight:800;letter-spacing:.03em}.navlinks{display:flex;gap:20px;font-size:.92rem}.hero{padding:74px 0 48px;display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:end}.eyebrow{color:var(--accent);font-size:.85rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;margin:14px 0 18px;letter-spacing:-.06em}.hero h1 span{color:var(--accent)}.lead{font-size:1.14rem;color:var(--muted);max-width:720px;margin:0}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat,.card{background:rgba(14,27,45,.82);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 14px 38px rgba(0,0,0,.15)}.stat strong{display:block;font-size:2rem;color:var(--accent)}.stat small{color:var(--muted)}section{padding:50px 0;border-top:1px solid rgba(41,65,94,.55)}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:24px}.section-head h2{margin:0;font-size:2rem}.section-head p{margin:0;color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.filter{padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.84rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{overflow:hidden;padding:0}.project-preview{height:170px;display:grid;place-items:center;background:linear-gradient(135deg,#172e4c,#1c1946);border-bottom:1px solid var(--line);position:relative}.project-preview::after{content:"HTML / CSS";font-size:1.25rem;font-weight:800;letter-spacing:.08em;color:rgba(238,245,255,.75)}.project:nth-child(2) .project-preview{background:linear-gradient(135deg,#143847,#242053)}.project:nth-child(3) .project-preview{background:linear-gradient(135deg,#26344e,#3a1d4f)}.project-body{padding:22px}.project h3{margin:0 0 8px;font-size:1.25rem}.project p{min-height:76px;margin:0 0 14px;color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}.tag{font-size:.76rem;padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:#d8e8fa}.actions{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-flex;padding:10px 14px;border-radius:9px;border:1px solid var(--line);font-size:.9rem;font-weight:700}.btn.primary{background:var(--accent);color:#06101d;border-color:var(--accent)}.btn:hover{text-decoration:none;transform:translateY(-1px)}.note{color:var(--muted);font-size:.95rem}.contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}footer{padding:28px 0 44px;color:var(--muted);font-size:.9rem}@media(max-width:850px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 24px))}.navlinks{display:none}.hero h1{font-size:3.2rem}.grid,.stats,.contact{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:8px}}
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+    .heading-line { display: block; }
+    .reveal-slide {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1), transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+    .reveal-slide.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    main img {
+      image-rendering: -webkit-optimize-contrast;
+      filter: contrast(1.03) saturate(1.05);
+      transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1), filter 400ms ease;
+      will-change: transform;
+    }
+    main img:hover, main a:hover img, main article:hover img, main div:hover > img {
+      transform: scale(1.06);
+      filter: contrast(1.06) saturate(1.1);
+    }
+    main article, main .stat-card {
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1), border-color 260ms ease;
+    }
+    main article:hover, main .stat-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px -8px rgba(18, 59, 53, 0.16);
+      border-color: #2F795F;
+    }
+    main a, main button, header a[data-component-id] {
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1), background-color 260ms ease, color 260ms ease, border-color 260ms ease;
+    }
+    main a[class*="bg-"]:hover, main button[type="submit"]:hover, header a[data-component-id]:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -6px rgba(45, 79, 56, 0.24);
+    }
+    main a[class*="bg-"]:active, main button[type="submit"]:active {
+      transform: translateY(0);
+    }
+    main a .material-symbols-outlined {
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    main a:hover .material-symbols-outlined {
+      transform: translateX(3px);
+    }
+    @keyframes liveSectionPulse {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 4px 14px -2px rgba(45, 79, 56, 0.16);
+      }
+      50% {
+        transform: translateY(-1px) scale(1.022);
+        box-shadow: 0 12px 26px -4px rgba(45, 79, 56, 0.30);
+      }
+    }
+    .is-active-section-btn {
+      animation: liveSectionPulse 3.8s ease-in-out infinite;
+    }
+    .is-active-section-btn:hover {
+      animation-play-state: paused;
+      transform: translateY(-2px) scale(1.02);
+    }
   </style>
 </head>
-<body>
-  <header class="wrap nav">
-    <a class="brand" href="https://bishtdbest.github.io/">LB / UI</a>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#approach">Approach</a>
-      <a href="#contact">Contact</a>
-      <a href="https://bishtdbest.github.io/">Profile ↗</a>
-    </nav>
-  </header>
+<body class="bg-background text-on-background font-body antialiased">
+  <a href="#top" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-md focus:bg-primary focus:text-on-primary focus:font-label focus:text-label-lg focus:shadow-md">Skip to main content</a>
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-  <main>
-    <section class="wrap hero" style="border-top:0">
-      <div>
-        <div class="eyebrow">Selected work</div>
-        <h1>HTML & <span>UI Projects</span></h1>
-        <p class="lead">A focused collection of responsive interfaces built with semantic HTML, modern CSS and mobile-first frontend techniques.</p>
-        <div class="actions" style="margin-top:26px">
-          <a class="btn primary" href="#projects">Explore projects</a>
-          <a class="btn" href="https://bishtdbest.github.io/">← Back to profile</a>
+    <!-- Sticky Header (Same Shell as Profile Homepage) -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="https://bishtdbest.github.io/" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <span class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 17L9.5 7L14 14L16.5 10.5L20 17H4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+              <circle cx="16.5" cy="6.5" r="2" fill="#E9A23B"></circle>
+            </svg>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary tracking-tight" data-design-text-token="title-md">Lalit Bisht</span>
+            <span class="font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">bishtdbest.github.io</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#projects" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1" data-design-text-token="label-lg">Projects</a>
+          <a href="#approach" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Approach</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+          <a href="https://bishtdbest.github.io/" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Profile ↗</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+          <a href="#contact" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded-md bg-accent text-on-accent font-label text-label-lg shadow-sm hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-lg">Contact me</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-surface-variant text-primary hover:bg-primary hover:text-on-primary transition-colors">
+            <span class="material-symbols-outlined notranslate" aria-hidden="true" translate="no">menu</span>
+          </button>
         </div>
       </div>
-      <div class="stats" aria-label="Portfolio statistics">
-        <div class="stat"><strong>40+</strong><small>PSD-to-HTML projects</small></div>
-        <div class="stat"><strong>14+</strong><small>Years of frontend experience</small></div>
-        <div class="stat"><strong>100%</strong><small>Responsive-first mindset</small></div>
-        <div class="stat"><strong>WCAG</strong><small>Accessibility-aware UI</small></div>
-      </div>
-    </section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Project collection</h2>
-          <p>Design-to-code implementation and responsive UI.</p>
-        </div>
-        <div class="filters" aria-label="Skills used">
-          <span class="filter">HTML5</span><span class="filter">CSS3</span><span class="filter">SCSS</span><span class="filter">BEM</span><span class="filter">Flexbox</span><span class="filter">CSS Grid</span><span class="filter">JavaScript</span><span class="filter">Accessibility</span>
-        </div>
-        <div class="grid">
-          <article class="card project">
-            <div class="project-preview" role="img" aria-label="Corporate website interface preview"></div>
-            <div class="project-body">
-              <h3>Corporate Website UI</h3>
-              <p>Reusable and responsive corporate website interface converted from a visual design into production-ready HTML and CSS.</p>
-              <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive</span></div>
-              <div class="actions"><a class="btn primary" href="project-01/">View demo ↗</a><a class="btn" href="https://github.com/bishtdbest/html-projects">Source ↗</a></div>
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface px-gutter-lg py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#projects" aria-current="page" class="py-2 font-label text-label-lg text-primary" data-design-text-token="label-lg">Projects</a>
+          <a href="#approach" class="py-2 font-label text-label-lg text-on-surface hover:text-primary" data-design-text-token="label-lg">Approach</a>
+          <a href="#contact" class="py-2 font-label text-label-lg text-on-surface hover:text-primary" data-design-text-token="label-lg">Contact</a>
+          <a href="https://bishtdbest.github.io/" class="py-2 font-label text-label-lg text-on-surface hover:text-primary" data-design-text-token="label-lg">Profile ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section class="bg-surface border-b border-outline-variant py-section-sm md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <span class="inline-flex items-center gap-gutter-xs w-fit px-3 py-1 rounded-full bg-surface-variant text-primary font-mono text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[15px] text-secondary notranslate" aria-hidden="true" translate="no">code</span>
+                <span>Selected work</span>
+              </span>
+              <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-primary text-balance" data-design-text-token="display-lg">
+                HTML &amp; <span class="text-secondary">UI Projects</span>
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+                A focused collection of responsive interfaces built with semantic HTML, modern CSS and mobile-first frontend techniques.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg shadow-sm hover:bg-secondary transition-colors">
+                  <span data-design-text-token="label-lg">Explore projects</span>
+                  <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">arrow_forward</span>
+                </a>
+                <a href="https://bishtdbest.github.io/" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-md bg-surface text-primary border border-primary font-label text-label-lg hover:bg-surface-variant transition-colors">
+                  <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">arrow_back</span>
+                  <span data-design-text-token="label-lg">Back to profile</span>
+                </a>
+              </div>
             </div>
-          </article>
-          <article class="card project">
-            <div class="project-preview" role="img" aria-label="Education website interface preview"></div>
-            <div class="project-body">
-              <h3>Education Website</h3>
-              <p>Mobile-first education website with clean typography, accessible structure and responsive sections for multiple screen sizes.</p>
-              <div class="tags"><span class="tag">Semantic HTML</span><span class="tag">Flexbox</span><span class="tag">Grid</span></div>
-              <div class="actions"><a class="btn primary" href="project-02/">View demo ↗</a><a class="btn" href="https://github.com/bishtdbest/html-projects">Source ↗</a></div>
+
+            <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch" aria-label="Portfolio statistics">
+              <div class="stat-card h-full bg-background rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <strong class="font-mono text-mono-lg text-primary tabular-nums" data-design-text-token="mono-lg">40+</strong>
+                  <span class="w-9 h-9 rounded-md bg-surface-variant text-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">code</span>
+                  </span>
+                </div>
+                <small class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">PSD-to-HTML projects</small>
+              </div>
+              <div class="stat-card h-full bg-background rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <strong class="font-mono text-mono-lg text-primary tabular-nums" data-design-text-token="mono-lg">14+</strong>
+                  <span class="w-9 h-9 rounded-md bg-surface-variant text-secondary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">workspace_premium</span>
+                  </span>
+                </div>
+                <small class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Years of frontend experience</small>
+              </div>
+              <div class="stat-card h-full bg-background rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <strong class="font-mono text-mono-lg text-primary tabular-nums" data-design-text-token="mono-lg">100%</strong>
+                  <span class="w-9 h-9 rounded-md bg-surface-variant text-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">devices</span>
+                  </span>
+                </div>
+                <small class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Responsive-first mindset</small>
+              </div>
+              <div class="stat-card h-full bg-background rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <strong class="font-mono text-mono-lg text-primary tabular-nums" data-design-text-token="mono-lg">WCAG</strong>
+                  <span class="w-9 h-9 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">verified_user</span>
+                  </span>
+                </div>
+                <small class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Accessibility-aware UI</small>
+              </div>
             </div>
-          </article>
-          <article class="card project">
-            <div class="project-preview" role="img" aria-label="Responsive landing page preview"></div>
-            <div class="project-body">
-              <h3>Responsive Landing Page</h3>
-              <p>Conversion-focused landing page built with reusable sections, responsive breakpoints and performance-conscious assets.</p>
-              <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
-              <div class="actions"><a class="btn primary" href="project-03/">View demo ↗</a><a class="btn" href="https://github.com/bishtdbest/html-projects">Source ↗</a></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Project Collection Section -->
+      <section id="projects" class="py-section-sm md:py-section bg-background border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-xl-mobile md:text-headline-xl text-primary text-balance" data-design-text-token="headline-xl">
+                Project collection
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-md">
+                Design-to-code implementation and responsive UI.
+              </p>
             </div>
-          </article>
-        </div>
-        <p class="note" style="margin-top:22px">Replace the sample project cards and links with your actual demos as you add them to this repository.</p>
-      </div>
-    </section>
+          </div>
 
-    <section id="approach">
-      <div class="wrap">
-        <div class="section-head"><h2>My frontend approach</h2><p>Focused on quality from first markup to final polish.</p></div>
-        <div class="grid">
-          <div class="card"><h3>01 · Understand</h3><p class="note">Analyse the design, content hierarchy, responsive behaviour and component opportunities before development.</p></div>
-          <div class="card"><h3>02 · Build</h3><p class="note">Create semantic, maintainable and reusable HTML/CSS with mobile-first layouts and clear naming.</p></div>
-          <div class="card"><h3>03 · Validate</h3><p class="note">Test browsers and screen sizes, check accessibility, fix visual details and optimize the final experience.</p></div>
+          <div class="flex flex-wrap gap-gutter-sm" aria-label="Skills used">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E34F26" d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm14.3 5.9H8.8l.2 2.3h8.1l-.6 6.8-4.5 1.2-4.5-1.2-.3-3.4h2.2l.2 1.7 2.4.7 2.4-.7.3-2.9H7.1L6.5 5.6h11l-.2 2.3z"></path></svg>
+              <span>HTML5</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1572B6" d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm14.1 14.9L12 18.3l-5.1-1.4-.3-3.4h2.2l.2 1.7 3 .8 3-.8.3-3.1H6.6l-.2-2.2h9.1l.2-2.3H6.2L6 5.4h12l-.9 11.5z"></path></svg>
+              <span>CSS3</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#CC6699"></circle><path fill="#FFFFFF" d="M15.8 9.2c-.3-.9-1.5-1.3-2.7-1-1.3.3-2.5 1.2-2.5 2.1 0 .8.9 1.3 2 1.7 1.2.4 2.1.9 2.1 1.9 0 1.3-1.4 2.3-3.1 2.5-1.2.1-2.3-.3-2.7-1.1l1.2-.7c.3.5.9.7 1.6.6.9-.1 1.6-.6 1.6-1.2 0-.5-.5-.8-1.5-1.2-1.4-.5-2.6-1.1-2.6-2.4 0-1.5 1.6-2.8 3.6-3.2 1.7-.3 3.2.2 3.7 1.4l-1.7.6z"></path></svg>
+              <span>SCSS</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[15px] text-primary notranslate" aria-hidden="true" translate="no">account_tree</span>
+              <span>BEM</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[15px] text-secondary notranslate" aria-hidden="true" translate="no">view_column</span>
+              <span>Flexbox</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[15px] text-secondary notranslate" aria-hidden="true" translate="no">grid_view</span>
+              <span>CSS Grid</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="#F7DF1E"></rect><path fill="#252D2B" d="M12.5 17.6c0 1.2-.7 1.9-1.9 1.9-.9 0-1.5-.5-1.8-1.1l1-.6c.2.4.4.7.9.7.4 0 .7-.2.7-.9V11h1.1v6.6zm2.5 1.9c-1.1 0-1.9-.5-2.3-1.3l1-.6c.3.5.7.8 1.3.8.6 0 .9-.3.9-.7 0-.5-.4-.7-1.1-1l-.4-.2c-1-.4-1.6-1-1.6-2.1 0-1 .8-1.8 2-1.8.9 0 1.5.3 1.9 1.1l-1 .6c-.2-.4-.5-.6-.9-.6-.4 0-.7.3-.7.6 0 .4.3.6.9.9l.4.2c1.2.5 1.8 1 1.8 2.2 0 1.2-.9 2-2.2 2z"></path></svg>
+              <span>JavaScript</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-primary font-mono text-label-sm shadow-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[15px] text-secondary notranslate" aria-hidden="true" translate="no">accessibility_new</span>
+              <span>Accessibility</span>
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-surface rounded-lg border border-outline-variant shadow-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="overflow-hidden border-b border-outline-variant bg-surface-variant">
+                  <img src="assets/images/portfolio_wp_corp.jpg" alt="Corporate website interface preview" class="w-full aspect-[16/10] object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Corporate Website UI</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Reusable and responsive corporate website interface converted from a visual design into production-ready HTML and CSS.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">HTML5</span>
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">CSS3</span>
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">Responsive</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg flex flex-wrap items-center gap-gutter-sm">
+                <a href="project-01/" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm hover:bg-secondary transition-colors">
+                  <span data-design-text-token="label-sm">View demo ↗</span>
+                </a>
+                <a href="https://github.com/bishtdbest/html-projects" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-surface text-primary border border-outline-variant font-label text-label-sm hover:bg-surface-variant hover:border-primary transition-colors">
+                  <span data-design-text-token="label-sm">Source ↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface rounded-lg border border-outline-variant shadow-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="overflow-hidden border-b border-outline-variant bg-surface-variant">
+                  <img src="assets/images/hero_websites_mockup.jpg" alt="Education website interface preview" class="w-full aspect-[16/10] object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Education Website</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Mobile-first education website with clean typography, accessible structure and responsive sections for multiple screen sizes.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">Semantic HTML</span>
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">Flexbox</span>
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">Grid</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg flex flex-wrap items-center gap-gutter-sm">
+                <a href="project-02/" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm hover:bg-secondary transition-colors">
+                  <span data-design-text-token="label-sm">View demo ↗</span>
+                </a>
+                <a href="https://github.com/bishtdbest/html-projects" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-surface text-primary border border-outline-variant font-label text-label-sm hover:bg-surface-variant hover:border-primary transition-colors">
+                  <span data-design-text-token="label-sm">Source ↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface rounded-lg border border-outline-variant shadow-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="overflow-hidden border-b border-outline-variant bg-surface-variant">
+                  <img src="assets/images/portfolio_html_festival.jpg" alt="Responsive landing page preview" class="w-full aspect-[16/10] object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Responsive Landing Page</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Conversion-focused landing page built with reusable sections, responsive breakpoints and performance-conscious assets.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">HTML5</span>
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">CSS3</span>
+                    <span class="px-2.5 py-1 rounded-full bg-surface-variant border border-outline-variant text-primary font-mono text-label-sm" data-design-text-token="label-sm">JavaScript</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg flex flex-wrap items-center gap-gutter-sm">
+                <a href="project-03/" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm hover:bg-secondary transition-colors">
+                  <span data-design-text-token="label-sm">View demo ↗</span>
+                </a>
+                <a href="https://github.com/bishtdbest/html-projects" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-surface text-primary border border-outline-variant font-label text-label-sm hover:bg-surface-variant hover:border-primary transition-colors">
+                  <span data-design-text-token="label-sm">Source ↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Replace the sample project cards and links with your actual demos as you add them to this repository.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. My Frontend Approach Section -->
+      <section id="approach" class="py-section-sm md:py-section bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-xl-mobile md:text-headline-xl text-primary text-balance" data-design-text-token="headline-xl">
+              My frontend approach
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-md">
+              Focused on quality from first markup to final polish.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-9 h-9 rounded-md bg-surface-variant text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">search_insights</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">01 · Understand</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Analyse the design, content hierarchy, responsive behaviour and component opportunities before development.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-9 h-9 rounded-md bg-surface-variant text-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">code_blocks</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">02 · Build</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Create semantic, maintainable and reusable HTML/CSS with mobile-first layouts and clear naming.
+              </p>
+            </article>
+
+            <article class="h-full bg-surface rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-9 h-9 rounded-md bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">verified</span>
+                </span>
+                <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">03 · Validate</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Test browsers and screen sizes, check accessibility, fix visual details and optimize the final experience.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Contact Section -->
+      <section id="contact" class="py-section-sm md:py-section bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-xl-mobile md:text-headline-xl text-primary text-balance" data-design-text-token="headline-xl">
+              Need a polished interface?
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-md">
+              Let’s discuss your next frontend project.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="h-full bg-background rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Lalit Bisht</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Senior Frontend / UI Developer · HTML, CSS, WordPress and Angular UI
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                <a href="mailto:bishtdbest@zohomail.in" class="inline-flex items-center justify-center gap-gutter-xs px-5 py-2.5 rounded-md bg-primary text-on-primary font-label text-label-sm hover:bg-secondary transition-colors">
+                  <span class="material-symbols-outlined text-title-md notranslate" aria-hidden="true" translate="no">mail</span>
+                  <span data-design-text-token="label-sm">Email me</span>
+                </a>
+                <a href="https://linkedin.com/in/bishtdbest" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-5 py-2.5 rounded-md bg-surface text-on-surface border border-outline-variant font-label text-label-sm hover:bg-surface-variant hover:border-primary transition-colors">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                  </svg>
+                  <span data-design-text-token="label-sm">LinkedIn ↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="h-full bg-background rounded-lg p-gutter-lg border border-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">More work</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Visit the main profile to explore WordPress projects, email templates and HTML5 banner ads.
+                </p>
+              </div>
+              <div class="pt-gutter-xs">
+                <a href="https://bishtdbest.github.io/" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-secondary hover:text-primary hover:underline" data-design-text-token="label-lg">
+                  <span>Open profile portfolio ↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Multi-Column Footer (Same Shell as Profile Homepage) -->
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-on-primary/20">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-md bg-accent text-on-accent flex items-center justify-center">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 17L9.5 7L14 14L16.5 10.5L20 17H4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Lalit Bisht</span>
+            </div>
+            <p class="font-body text-body-sm text-on-primary/80 text-pretty" data-design-text-token="body-sm">
+              Portfolio of Lalit Bisht — Senior Frontend &amp; UI Developer with 14+ years of experience crafting pixel-perfect, responsive, and accessible web interfaces.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Portfolio</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-on-primary/80">
+              <li><a href="https://bishtdbest.github.io/html-projects/" class="text-accent transition-colors" data-design-text-token="body-sm">HTML Projects</a></li>
+              <li><a href="https://bishtdbest.github.io/email-projects/" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Email Projects</a></li>
+              <li><a href="https://bishtdbest.github.io/html5-ads-projects/" class="hover:text-accent transition-colors" data-design-text-token="body-sm">HTML5 Ads</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Navigation</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-on-primary/80">
+              <li><a href="#projects" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Projects</a></li>
+              <li><a href="#approach" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Approach</a></li>
+              <li><a href="#contact" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Contact</a></li>
+              <li><a href="https://bishtdbest.github.io/" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Profile ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Connect</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-on-primary/80">
+              <li><a href="https://github.com/bishtdbest" target="_blank" rel="noreferrer" class="hover:text-accent transition-colors" data-design-text-token="body-sm">GitHub ↗</a></li>
+              <li><a href="https://linkedin.com/in/bishtdbest" target="_blank" rel="noreferrer" class="hover:text-accent transition-colors" data-design-text-token="body-sm">LinkedIn ↗</a></li>
+              <li><a href="https://instagram.com/bishtdbest" target="_blank" rel="noreferrer" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Instagram ↗</a></li>
+              <li><a href="https://facebook.com/bishtdbest" target="_blank" rel="noreferrer" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Facebook ↗</a></li>
+              <li><a href="https://youtube.com/@bishtdbest" target="_blank" rel="noreferrer" class="hover:text-accent transition-colors" data-design-text-token="body-sm">YouTube ↗</a></li>
+              <li><a href="https://bishtdbest.github.io/" target="_blank" rel="noreferrer" class="hover:text-accent transition-colors" data-design-text-token="body-sm">bishtdbest.github.io ↗</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-on-primary/80" data-design-text-token="body-sm">
+            © 2026 Lalit Bisht · HTML &amp; UI Projects
+          </p>
+          <div class="flex items-center gap-gutter-lg font-body text-body-sm text-on-primary/80">
+            <a href="https://bishtdbest.github.io/" class="hover:text-accent transition-colors" data-design-text-token="body-sm">Back to Profile</a>
+          </div>
         </div>
       </div>
-    </section>
+    </footer>
 
-    <section id="contact">
-      <div class="wrap">
-        <div class="section-head"><h2>Need a polished interface?</h2><p>Let’s discuss your next frontend project.</p></div>
-        <div class="contact">
-          <div class="card"><h3>Lalit Bisht</h3><p class="note">Senior Frontend / UI Developer · HTML, CSS, WordPress and Angular UI</p><div class="actions"><a class="btn primary" href="mailto:bishtdbest@zohomail.in">Email me</a><a class="btn" href="https://linkedin.com/in/bishtdbest" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
-          <div class="card"><h3>More work</h3><p class="note">Visit the main profile to explore WordPress projects, email templates and HTML5 banner ads.</p><a href="https://bishtdbest.github.io/">Open profile portfolio ↗</a></div>
-        </div>
-      </div>
-    </section>
-  </main>
+  </div>
 
-  <footer class="wrap">© 2026 Lalit Bisht · HTML & UI Projects</footer>
-</body>
-</html>
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      if (navigator.webdriver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      var sections = document.querySelectorAll('main section');
+      sections.forEach(function (sec) {
+        sec.querySelectorAll('h1, h2').forEach(function (h) {
+          if (h.children.length === 0) {
+            var words = h.textContent.trim().split(/\s+/);
+            if (words.length >= 4) {
+              var mid = Math.ceil(words.length / 2);
+              var line1 = words.slice(0, mid).join(' ');
+              var line2 = words.slice(mid).join(' ');
+              h.innerHTML = '';
+              var s1 = document.createElement('span');
+              s1.className = 'heading-line reveal-slide';
+              s1.style.setProperty('--reveal-delay', '100ms');
+              s1.textContent = line1;
+              var s2 = document.createElement('span');
+              s2.className = 'heading-line reveal-slide';
+              s2.style.setProperty('--reveal-delay', '220ms');
+              s2.textContent = line2;
+              h.appendChild(s1);
+              h.appendChild(s2);
+            } else {
+              h.classList.add('reveal-slide');
+              h.style.setProperty('--reveal-delay', '120ms');
+            }
+          }
+        });
+
+        var step = 0;
+        sec.querySelectorAll(':scope > div > span[class*="rounded-full"], :scope > div > div > div > span[class*="rounded-full"]').forEach(function (el) {
+          el.classList.add('reveal-slide');
+          el.style.setProperty('--reveal-delay', '0ms');
+        });
+        sec.querySelectorAll('p').forEach(function (p, i) {
+          if (!p.closest('article') && !p.closest('form')) {
+            p.classList.add('reveal-slide');
+            p.style.setProperty('--reveal-delay', (260 + Math.min(i, 3) * 80) + 'ms');
+          }
+        });
+        sec.querySelectorAll('article, .stat-card').forEach(function (el) {
+          el.classList.add('reveal-slide');
+          el.style.setProperty('--reveal-delay', (340 + (step++ % 4) * 80) + 'ms');
+        });
+        sec.querySelectorAll('a[class*="bg-"], button[type="submit"]').forEach(function (btn, i) {
+          if (!btn.closest('article')) {
+            btn.classList.add('reveal-slide');
+            btn.style.setProperty('--reveal-delay', (420 + Math.min(i, 2) * 70) + 'ms');
+          }
+        });
+      });
+
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.querySelectorAll('.reveal-slide').forEach(function (el) {
+              el.classList.add('is-visible');
+            });
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      var navLinks = document.querySelectorAll('header nav[aria-label="Main navigation"] a');
+      var activeObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            document.querySelectorAll('.is-active-section-btn').forEach(function (b) {
+              b.classList.remove('is-active-section-btn');
+            });
+            var primaryBtn = entry.target.querySelector('a[class*="bg-primary"], a[class*="bg-secondary"], a[class*="bg-accent"], button[type="submit"]');
+            if (primaryBtn) primaryBtn.classList.add('is-active-section-btn');
+
+            var id = entry.target.getAttribute('id');
+            if (id) {
+              navLinks.forEach(function (link) {
+                var href = link.getAttribute('href');
+                if (href === '#' + id) {
+                  link.setAttribute('aria-current', 'page');
+                  link.classList.add('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                  link.classList.remove('text-on-surface');
+                } else if (href && href.startsWith('#')) {
+                  link.removeAttribute('aria-current');
+                  link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                  link.classList.add('text-on-surface');
+                }
+              });
+            }
+          }
+        });
+      }, { threshold: 0.3, rootMargin: '-10% 0px -25% 0px' });
+
+      sections.forEach(function (sec) {
+        revealObserver.observe(sec);
+        activeObserver.observe(sec);
+      });
+    })();
+  </script>
+
+</body></html>
